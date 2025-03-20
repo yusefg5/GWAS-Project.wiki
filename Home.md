@@ -1,3 +1,3 @@
 Welcome to the GWAS-Project wiki!
 
-#GWAS workshop
+## Genome-Wide Association Studies (GWAS)
